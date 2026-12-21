@@ -15,7 +15,7 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<RiftStalker>> RIFT_STALKER = ENTITY_TYPES.register(
             "rift_stalker",
             () -> EntityType.Builder.of(RiftStalker::new, MobCategory.MONSTER)
-                    .sized(0.82F, 2.45F)
+                    .sized(1.0F, 2.8F)
                     .clientTrackingRange(12)
                     .updateInterval(2)
                     .build("rift_echoes:rift_stalker")

@@ -1,5 +1,6 @@
 {
   "itemGroup.rift_echoes.main": "Rift Echoes",
+  "item.rift_echoes.rift_manual": "Rift Echoes Field Manual",
   "item.rift_echoes.rift_shard": "Rift Shard",
   "item.rift_echoes.void_heart": "Void Heart",
   "item.rift_echoes.rift_sigil": "Rift Sigil",
@@ -7,9 +8,10 @@
   "item.rift_echoes.rift_stalker_spawn_egg": "Rift Stalker Spawn Egg",
   "entity.rift_echoes.rift_stalker": "Rift Stalker",
   "message.rift_echoes.summoned": "The rift tears open... watch your back.",
-  "message.rift_echoes.no_room": "The space here is too unstable to summon the Rift Stalker.",
-  "tooltip.rift_echoes.sigil": "Right-click a block at range to summon the Rift Stalker.",
-  "tooltip.rift_echoes.sigil_warning": "Be ready: it will not despawn on its own.",
-  "tooltip.rift_echoes.blade": "A weapon forged from the edge of a rift.",
-  "tooltip.rift_echoes.blade_ability": "Right-click: dash forward and slash nearby foes (4s cooldown)"
+  "message.rift_echoes.no_room": "The space is too unstable to summon the Rift Stalker.",
+  "tooltip.rift_echoes.manual": "Right-click to read crafting, summoning and combat tips.",
+  "tooltip.rift_echoes.sigil": "Right-click a block to summon the Rift Stalker.",
+  "tooltip.rift_echoes.sigil_warning": "Consumed on use. The boss will not despawn naturally!",
+  "tooltip.rift_echoes.blade": "A weapon forged from rift shards and a void heart.",
+  "tooltip.rift_echoes.blade_ability": "Right-click: dash forward and slash nearby enemies (4s cooldown)."
 }

@@ -17,6 +17,7 @@ public final class ModCreativeTabs {
                     .title(Component.translatable("itemGroup.rift_echoes.main"))
                     .icon(() -> new ItemStack(ModItems.RIFT_SIGIL.get()))
                     .displayItems((parameters, output) -> {
+                        output.accept(ModItems.RIFT_MANUAL.get());
                         output.accept(ModItems.RIFT_SIGIL.get());
                         output.accept(ModItems.RIFT_SHARD.get());
                         output.accept(ModItems.VOID_HEART.get());

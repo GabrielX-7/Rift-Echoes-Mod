@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    " P "
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "B": { "item": "minecraft:book" },
+    "P": { "item": "minecraft:paper" }
+  },
+  "result": { "item": "rift_echoes:rift_manual", "count": 1 }
+}

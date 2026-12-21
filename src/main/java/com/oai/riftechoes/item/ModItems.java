@@ -11,6 +11,9 @@ import net.minecraftforge.registries.RegistryObject;
 public final class ModItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, RiftEchoes.MODID);
 
+    public static final RegistryObject<Item> RIFT_MANUAL = ITEMS.register("rift_manual",
+            () -> new RiftManualItem(new Item.Properties().stacksTo(1)));
+
     public static final RegistryObject<Item> RIFT_SHARD = ITEMS.register("rift_shard",
             () -> new Item(new Item.Properties()));
 

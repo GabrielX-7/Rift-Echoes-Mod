@@ -33,7 +33,7 @@ jobs:
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
         with:
-          name: rift-echoes-forge-1.20.1
-          path: build/libs/rift_echoes-1.0.0.jar
+          name: rift-echoes-forge-1.20.1-v1.1.0
+          path: build/libs/rift_echoes-1.1.0.jar
           if-no-files-found: error
           retention-days: 14

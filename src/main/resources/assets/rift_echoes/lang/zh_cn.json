@@ -1,5 +1,6 @@
 {
   "itemGroup.rift_echoes.main": "裂隙回响",
+  "item.rift_echoes.rift_manual": "裂隙回响调查手册",
   "item.rift_echoes.rift_shard": "裂隙碎片",
   "item.rift_echoes.void_heart": "虚空之心",
   "item.rift_echoes.rift_sigil": "裂隙召唤符",
@@ -8,8 +9,9 @@
   "entity.rift_echoes.rift_stalker": "裂隙猎手",
   "message.rift_echoes.summoned": "裂隙被撕开了……小心身后。",
   "message.rift_echoes.no_room": "这里的空间不够稳定，无法召唤裂隙猎手。",
-  "tooltip.rift_echoes.sigil": "右键点击远处方块，召唤裂隙猎手。",
-  "tooltip.rift_echoes.sigil_warning": "准备好再使用：它不会主动消失。",
-  "tooltip.rift_echoes.blade": "一把从裂隙中锻出的武器。",
-  "tooltip.rift_echoes.blade_ability": "右键：向前突进并斩击附近敌人（冷却 4 秒）"
+  "tooltip.rift_echoes.manual": "右键阅读：合成、召唤与战斗指南",
+  "tooltip.rift_echoes.sigil": "右键点击方块，召唤裂隙猎手。",
+  "tooltip.rift_echoes.sigil_warning": "一次性消耗。Boss不会自然消失，准备好再使用！",
+  "tooltip.rift_echoes.blade": "以裂隙碎片和虚空之心锻造的武器。",
+  "tooltip.rift_echoes.blade_ability": "右键：向前突进并斩击附近敌人（冷却4秒）"
 }
