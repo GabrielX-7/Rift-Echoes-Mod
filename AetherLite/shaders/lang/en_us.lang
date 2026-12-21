@@ -1,0 +1,4 @@
+option.WATER_REFLECTIONS=Water Screen-Space Reflections
+option.PROCEDURAL_CLOUDS=Procedural Sky Clouds
+option.shadowMapResolution=Shadow Map Resolution
+option.shadowDistance=Shadow Distance
