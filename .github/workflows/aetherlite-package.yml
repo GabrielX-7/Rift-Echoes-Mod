@@ -1,0 +1,32 @@
+name: Package AetherLite Shader Pack
+
+on:
+  push:
+    branches: [ aetherlite-shaderpack ]
+    paths:
+      - 'AetherLite/**'
+      - '.github/workflows/aetherlite-package.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Package shaderpack
+        run: |
+          mkdir -p dist
+          cd AetherLite
+          zip -qr ../dist/AetherLite-0.1.0-alpha.zip .
+          unzip -t ../dist/AetherLite-0.1.0-alpha.zip
+      - name: Upload shaderpack
+        uses: actions/upload-artifact@v4
+        with:
+          name: AetherLite-0.1.0-alpha
+          path: dist/AetherLite-0.1.0-alpha.zip
+          if-no-files-found: error
+          retention-days: 30
