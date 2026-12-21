@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CAC",
+    "AEA",
+    "CAC"
+  ],
+  "key": {
+    "C": { "item": "minecraft:crying_obsidian" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "E": { "item": "minecraft:ender_eye" }
+  },
+  "result": { "item": "rift_echoes:rift_sigil", "count": 1 }
+}

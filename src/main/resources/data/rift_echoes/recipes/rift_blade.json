@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SHS",
+    " D "
+  ],
+  "key": {
+    "S": { "item": "rift_echoes:rift_shard" },
+    "H": { "item": "rift_echoes:void_heart" },
+    "D": { "item": "minecraft:diamond_sword" }
+  },
+  "result": { "item": "rift_echoes:rift_blade", "count": 1 }
+}
