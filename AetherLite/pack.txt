@@ -1,0 +1,2 @@
+AetherLite 0.1.0-alpha
+Lightweight water, sky and lighting shaderpack for Iris/Oculus.
