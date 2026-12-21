@@ -1,0 +1,4 @@
+option.WATER_REFLECTIONS=水面屏幕空间反射
+option.PROCEDURAL_CLOUDS=程序化天空云层
+option.shadowMapResolution=阴影贴图分辨率
+option.shadowDistance=阴影距离
