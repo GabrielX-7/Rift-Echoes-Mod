@@ -1,0 +1,45 @@
+name: Build AetherLite Forge Edition
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ aetherlite-forge-mod ]
+    paths:
+      - 'AetherLiteForge-source-0.2.0-alpha.tar.xz'
+      - '.github/workflows/aetherlite-forge-build.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Extract AetherLite Forge source
+        run: tar -xJf AetherLiteForge-source-0.2.0-alpha.tar.xz
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.8'
+
+      - name: Build standalone Forge mod
+        run: gradle -p AetherLiteForge build --no-daemon --stacktrace
+
+      - name: Upload AetherLite JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: AetherLite-Forge-1.20.1-0.2.0-alpha
+          path: AetherLiteForge/build/libs/aetherlite-forge-0.2.0-alpha.jar
+          if-no-files-found: error
+          retention-days: 14
