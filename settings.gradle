@@ -5,5 +5,4 @@ pluginManagement {
     }
 }
 
-
-rootProject.name = 'rift_echoes'
+rootProject.name = 'mouthblade-forge'
