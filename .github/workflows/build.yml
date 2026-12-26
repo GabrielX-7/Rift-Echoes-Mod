@@ -30,6 +30,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: mouthblade-forge-1.20.1-v0.1.0
-          path: build/libs/rift_echoes-1.2.0.jar
+          path: build/libs/*.jar
           if-no-files-found: error
           retention-days: 14
