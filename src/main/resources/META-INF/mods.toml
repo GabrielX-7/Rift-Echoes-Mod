@@ -4,20 +4,40 @@ license="MIT"
 
 [[mods]]
 modId="rift_echoes"
-version="1.0.0"
+version="1.2.0"
 displayName="Rift Echoes | 裂隙回响"
 authors="OpenAI"
-description='''A compact boss-hunt adventure for Minecraft 1.20.1.
-Summon the Rift Stalker, survive its second phase, and forge the Rift Blade.'''
+description='''A compact boss-hunt adventure for Minecraft 1.20.1.'''
 
 [[dependencies.rift_echoes]]
 modId="forge"
 mandatory=true
-versionRange="[47.3.0,]"
+versionRange="[47.3.0,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.rift_echoes]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[mods]]
+modId="mouthblade"
+version="0.1.0"
+displayName="Mouthblade | 嘴强王者·万象"
+authors="OpenAI"
+description='''A sentient weapon with personality, bond levels, magical abilities and random banter.'''
+
+[[dependencies.mouthblade]]
+modId="forge"
+mandatory=true
+versionRange="[47.3.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mouthblade]]
 modId="minecraft"
 mandatory=true
 versionRange="[1.20.1,1.21)"
