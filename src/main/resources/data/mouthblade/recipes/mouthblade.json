@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" CE", " DC", "S  "],
+  "key": {
+    "C": {"item": "mouthblade:echo_crystal"},
+    "E": {"item": "minecraft:ender_eye"},
+    "D": {"item": "minecraft:diamond"},
+    "S": {"item": "minecraft:blaze_rod"}
+  },
+  "result": {"item": "mouthblade:mouthblade"}
+}
