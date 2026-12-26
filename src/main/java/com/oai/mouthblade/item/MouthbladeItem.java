@@ -21,7 +21,7 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 
 import java.util.List;
-import java.util.Random;
+import net.minecraft.util.RandomSource;
 
 public class MouthbladeItem extends SwordItem {
     private static final String XP = "MouthbladeXP";
@@ -98,7 +98,7 @@ public class MouthbladeItem extends SwordItem {
         if (!level.isClientSide) {
             int rank = getLevel(stack);
             player.getCooldowns().addCooldown(this, Math.max(80, 240 - rank * 12));
-            Random random = player.getRandom();
+            RandomSource random = player.getRandom();
             int roll = random.nextInt(rank >= 5 ? 6 : 5);
             String line;
             switch (roll) {
