@@ -5,32 +5,26 @@ plugins {
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
 }
 
-group = 'com.oai.riftechoes'
-version = '1.1.0'
+group = 'com.oai'
+version = '1.2.0'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 minecraft {
     mappings channel: 'official', version: '1.20.1'
-
     copyIdeResources = true
-
     runs {
         configureEach {
             workingDirectory project.file('run')
             property 'forge.logging.markers', 'REGISTRIES'
             property 'forge.logging.console.level', 'info'
             mods {
-                rift_echoes {
-                    source sourceSets.main
-                }
+                rift_echoes { source sourceSets.main }
+                mouthblade { source sourceSets.main }
             }
         }
-
         client {}
-        server {
-            args '--nogui'
-        }
+        server { args '--nogui' }
         gameTestServer {}
         data {
             args '--mod', 'rift_echoes', '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
@@ -39,19 +33,13 @@ minecraft {
 }
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
-
-repositories {
-    mavenCentral()
-}
-
-dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
-}
+repositories { mavenCentral() }
+dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.3.0' }
 
 jar {
     manifest {
         attributes([
-            'Specification-Title'     : 'rift_echoes',
+            'Specification-Title'     : 'rift_echoes + mouthblade',
             'Specification-Vendor'    : 'OpenAI',
             'Specification-Version'   : '1',
             'Implementation-Title'    : project.name,
@@ -61,6 +49,4 @@ jar {
     }
 }
 
-tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8'
-}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
